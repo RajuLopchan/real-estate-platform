@@ -1,9 +1,10 @@
-const App = () => {
-  return (
-    <div>
-      Real Estate Project
-    </div>
-  )
-}
+import { CssBaseline, ThemeProvider } from "@mui/material";
 
-export default App
+import theme from "@/app/theme/theme";
+const App = () => (
+  <ThemeProvider theme={theme}>
+    <CssBaseline />
+  </ThemeProvider>
+);
+
+export default App;
